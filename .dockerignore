@@ -1,4 +1,4 @@
-# The image is built entirely from downloaded sources (bas2tap). Nothing from
-# the repository needs to be sent as build context: the sources are mounted at
-# runtime, not copied into the image.
+# The image is built entirely from downloaded sources (bas2tap, iDSK) and Debian packages (python3). Nothing from
+# the repository needs to be sent as build context: the sources and the project tools (tools/) are
+# mounted at runtime, not copied into the image.
 *
